@@ -1,0 +1,40 @@
+http://127.0.0.1:5000/filme
+
+Body - raw - JSON 
+
+    {
+        título:O Poderoso Chefão,
+        gênero: Drama,
+        duração: 175 minutos,
+        anodelançamento: 1972,
+        diretor: Francis Ford Coppola,
+    },
+    {
+        "titulo": "A Lista de Schindler",
+        "genero": "Drama",
+        "duracao": 195,
+        "ano_lancamento": 1993,
+        "diretor": "Steven Spielberg"
+    },
+    {
+        "titulo": "Inception",
+        "genero": "Sci-Fi",
+        "duracao": 148,
+        "ano_lancamento": 2010,
+        "diretor": "Christopher Nolan"
+    },
+    {
+        "titulo": "The Dark Knight",
+        "genero": "Action",
+        "duracao": 152,
+        "ano_lancamento": 2008,
+        "diretor": "Christopher Nolan"
+    },
+    {
+        "titulo": "Forrest Gump",
+        "genero": "Drama",
+        "duracao": 142,
+        "ano_lancamento": 1994,
+        "diretor": "Robert Zemeckis"
+    }
+
